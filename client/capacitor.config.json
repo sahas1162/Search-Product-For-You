@@ -1,0 +1,8 @@
+{
+  "appId": "com.searchproductforyou.app",
+  "appName": "Search Product For You",
+  "webDir": "dist",
+  "android": {
+    "allowMixedContent": false
+  }
+}

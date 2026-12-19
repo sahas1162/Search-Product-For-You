@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">Search Product For You</string>
+    <string name="title_activity_main">Search Product For You</string>
+    <string name="package_name">com.searchproductforyou.app</string>
+    <string name="custom_url_scheme">com.searchproductforyou.app</string>
+</resources>
